@@ -1,5 +1,7 @@
 ### Versions we're currently using:
-
+* ionic - 1.7.10
+* Cordova - 5.4.1
+* Cordova Platforms - android 4.1.1, ios 3.9.2
 
 ### Necessary Cordova plugins, install with 'sudo cordova -g plugin':
 * com.google.playservices 23.0.0 "Google Play Services for Android"
