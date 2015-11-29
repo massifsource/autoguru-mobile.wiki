@@ -1,5 +1,7 @@
-### Necessary Cordova plugins, install with 'sudo cordova -g plugin':
+### Versions we're currently using:
 
+
+### Necessary Cordova plugins, install with 'sudo cordova -g plugin':
 * com.google.playservices 23.0.0 "Google Play Services for Android"
 * com.ionic.keyboard 1.0.4 "Keyboard"
 * cordova-plugin-admob 2.9.9 "AdMob Plugin Pro"
