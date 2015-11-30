@@ -3,9 +3,8 @@
 * Cordova - 5.4.1
 * Cordova Platforms - android 4.1.1, ios 3.9.2
 
-### Necessary Cordova plugins, 
+### Necessary Cordova plugins
 install with 
-
 ```
 sudo cordova -g plugin add <plugin-name>
 ```
