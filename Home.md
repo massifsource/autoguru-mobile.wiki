@@ -5,7 +5,10 @@
 
 ### Necessary Cordova plugins, 
 install with 
-```sudo cordova -g plugin add <plugin-name>```
+
+```
+sudo cordova -g plugin add <plugin-name>
+```
 
 * com.google.playservices 23.0.0 "Google Play Services for Android"
 * com.ionic.keyboard 1.0.4 "Keyboard"
