@@ -3,7 +3,10 @@
 * Cordova - 5.4.1
 * Cordova Platforms - android 4.1.1, ios 3.9.2
 
-### Necessary Cordova plugins, install with 'sudo cordova -g plugin':
+### Necessary Cordova plugins, 
+install with 
+```sudo cordova -g plugin add <plugin-name>```
+
 * com.google.playservices 23.0.0 "Google Play Services for Android"
 * com.ionic.keyboard 1.0.4 "Keyboard"
 * cordova-plugin-admob 2.9.9 "AdMob Plugin Pro"
