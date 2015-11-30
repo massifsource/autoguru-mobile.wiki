@@ -21,3 +21,5 @@ sudo cordova -g plugin add <plugin-name>
 * cordova-plugin-googleplayservices 19.0.3 "Google Play Services for Android"
 * cordova-plugin-inappbrowser 1.1.0 "InAppBrowser"
 * cordova-plugin-x-socialsharing 5.0.7 "SocialSharing"
+* cordova-plugin-network-information 1.1.0 "Network Information"
+* cordova-plugin-whitelist 1.2.0 "Whitelist"
